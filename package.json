@@ -1,0 +1,30 @@
+{
+  "name": "askfirst",
+  "version": "0.1.0",
+  "description": "A TypeScript browser agent that plans, uses MCP tools, and asks before it acts.",
+  "author": "Sushant Dagar <email2sushantdagar@gmail.com> (https://github.com/Sushant-Dagar)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Sushant-Dagar/askfirst.git"
+  },
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "agent": "tsx src/cli.ts",
+    "mcp:browser": "tsx src/mcp/browserServerMain.ts",
+    "eval": "tsx evals/runEval.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "^1.65.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  }
+}
